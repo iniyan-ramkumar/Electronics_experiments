@@ -1,0 +1,91 @@
+# ---------- Secrets / credentials ----------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.jks
+*.keystore
+id_rsa*
+id_ed25519*
+secrets.h
+secrets.*
+credentials.*
+*credentials*.json
+*secret*.json
+config.local.*
+wifi_config.*
+.npmrc
+.netrc
+
+# ---------- Node / JS ----------
+node_modules/
+.pnpm-store/
+.yarn/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm/
+.eslintcache
+*.tsbuildinfo
+
+# ---------- Build output / caches ----------
+dist/
+build/
+out/
+coverage/
+.vite/
+.vite-temp/
+.vitest-cache/
+.cache/
+.parcel-cache/
+.turbo/
+dev-dist/
+
+# ---------- Arduino / ESP32 ----------
+*.elf
+*.bin
+*.hex
+*.map
+*.eep
+*.lst
+*.o
+*.a
+*.d
+*.bak
+.arduino15/
+.arduino/
+/build/
+**/build/
+**/*.ino.*.bin
+sketch/*.generated.*
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# ---------- Logs / temp ----------
+*.log
+*.tmp
+*.temp
+*.swp
+*~
+
+# ---------- OS ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# ---------- Editors / IDEs ----------
+.vscode/
+.idea/
+*.code-workspace
+.cursor/
